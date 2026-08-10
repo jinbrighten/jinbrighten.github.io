@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-I started a visiting research stay at Purdue University, collaborating with Prof. Younghyun Kim's group on interaction-constrained pose perception from Aug 1 to Oct 31!
+I started a visiting research stay at Purdue University, collaborating with Prof. [Younghyun Kim's group](https://engineering.purdue.edu/neis/) from Aug 1 to Oct 31!
