@@ -64,6 +64,12 @@ ninja.data = [{
           section: "News",},{id: "news-our-paper-spatialblend-relational-reconstruction-for-cross-space-presence-in-heterogeneous-spaces-is-accepted-to-acm-uist-2026",
           title: 'Our paper SpatialBlend: Relational Reconstruction for Cross-Space Presence in Heterogeneous Spaces is accepted...',
           description: "",
+          section: "News",},{id: "news-our-paper-hirop-grasp-informed-object-pose-estimation-under-hand-occlusion-is-accepted-to-iclr-2027-check-out-the-project-page-for-more-details",
+          title: 'Our paper HIROP: Grasp-Informed Object Pose Estimation under Hand Occlusion is accepted to...',
+          description: "",
+          section: "News",},{id: "news-our-paper-proxemic-preservation-a-framework-for-presence-translation-across-spaces-is-accepted-to-acm-chi-2027",
+          title: 'Our paper Proxemic Preservation: A Framework for Presence Translation Across Spaces is accepted...',
+          description: "",
           section: "News",},{
         id: 'social-cv',
         title: 'CV',
